@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -w -O2 -g -ggdb -w  -shared -Wl,-soname,libgmock_main.so -o ../lib/libgmock_main.so CMakeFiles/gmock_main.dir/src/gmock_main.cc.o  -Wl,-rpath,/home/bbb/ICP_P2P/build/gtest/lib ../lib/libgmock.so ../lib/libgtest.so -lpthread 

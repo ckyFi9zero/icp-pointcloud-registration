@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -w  -O2 -g -ggdb -w   -shared -Wl,-soname,libkdtree.so -o ../../lib/libkdtree.so CMakeFiles/kdtree.dir/kdtree.cpp.o 

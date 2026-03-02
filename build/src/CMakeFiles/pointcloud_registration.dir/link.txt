@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -w  -O2 -g -ggdb -w   -shared -Wl,-soname,libpointcloud_registration.so -o ../../lib/libpointcloud_registration.so CMakeFiles/pointcloud_registration.dir/pointcloud_registration.cpp.o 
